@@ -2,8 +2,6 @@
 
 Wi-Fi deployment portfolio project for The Frankie Shop boutique in Paris.
 
-![The Frankie Shop storefront](assets/storefront.jpg)
-
 ## Project overview
 
 The boutique already had a fiber connection installed. My work focused on deploying and managing the UniFi wireless access points for the store.
@@ -17,17 +15,20 @@ The boutique already had a fiber connection installed. My work focused on deploy
 
 ## Boutique gallery
 
-![Boutique interior](assets/interior.jpg)
-
-![The Frankie Shop at 7 Saint-Claude](assets/boutique.avif)
+<table>
+  <tr>
+    <td align="center"><img src="assets/storefront.jpg" alt="The Frankie Shop storefront" width="300" height="200"><br>Storefront</td>
+    <td align="center"><img src="assets/interior.jpg" alt="Boutique interior" width="300" height="200"><br>Boutique interior</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/boutique.avif" alt="The Frankie Shop at 7 Saint-Claude" width="300" height="200"><br>7 Saint-Claude</td>
+    <td align="center"><img src="assets/hardware.avif" alt="Hardware reference" width="300" height="200"><br>Hardware reference</td>
+  </tr>
+</table>
 
 ## Floor plans
 
 - [Ground floor](assets/ground-floor.pdf)
 - [Basement floor](assets/basement-floor.pdf)
-
-## Project materials
-
-[Hardware reference image](assets/hardware.avif)
 
 Network passwords and device addresses are omitted from this public portfolio.
