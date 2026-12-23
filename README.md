@@ -4,14 +4,13 @@ Wi-Fi deployment portfolio project for The Frankie Shop boutique in Paris.
 
 ## Project overview
 
-The boutique already had a fiber connection installed. My work focused on deploying and managing the UniFi wireless access points and connecting the Shopify POS to the network.
+The Frankie Shop’s Marais boutique already had a fiber connection when I arrived. My assignment covered the boutique’s wireless deployment and the network connection for the Shopify point-of-sale setup.
 
-## My contribution
+## Wi-Fi deployment
 
-- Configured and named the UniFi access points and assigned IP addresses.
-- Created separate Wi-Fi networks for guests, staff, and stock operations.
-- Set up a virtual UniFi controller to adopt and centrally manage the access points.
-- Configured the Shopify POS on the network and tested its connectivity as a client.
+I brought in the UniFi access points and configured them for the boutique. I gave each device a name and assigned its IP address so the equipment could be identified and managed.
+
+I set up three Wi-Fi networks with their respective passwords, one each for guests, staff, and stock operations. I also deployed a virtual UniFi controller and adopted the access points into it, giving me a central place to manage the devices.
 
 ## Boutique gallery
 
@@ -29,7 +28,9 @@ The boutique already had a fiber connection installed. My work focused on deploy
 
 ## Hardware and Shopify POS
 
-I configured the Shopify POS to use the network I deployed and tested it as a connected client.
+The checkout package included an iPad running Shopify POS, the cash register (caisse), and a card payment terminal (TPE). I configured the Shopify POS to connect to the boutique network and tested it as a client of the Wi-Fi deployment.
+
+This check confirmed the POS could connect to the network. The hardware reference below illustrates the checkout equipment.
 
 ![Hardware reference](assets/gallery/hardware.jpg)
 
