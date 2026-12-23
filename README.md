@@ -1,16 +1,19 @@
 # The Frankie Shop — Marais
 
-Wi-Fi deployment portfolio project for The Frankie Shop boutique in Paris.
+**Mostafa GUELLIL**  
+Wi-Fi & Shopify POS deployment
 
 ## Project overview
 
-The Frankie Shop’s Marais boutique already had a fiber connection when I arrived. My assignment covered the boutique’s wireless deployment and the network connection for the Shopify point-of-sale setup.
+I delivered the wireless deployment and Shopify POS network setup for The Frankie Shop’s Marais boutique in Paris. The existing fiber connection provided the site’s internet service. My work covered the UniFi access points, wireless networks, centralized management and POS connectivity.
 
 ## Wi-Fi deployment
 
-I brought in the UniFi access points and configured them for the boutique. I gave each device a name and assigned its IP address so the equipment could be identified and managed.
+I configured the UniFi access points for the boutique, assigned each device a name and IP address, and brought them under a virtual UniFi controller for centralized management.
 
-I set up three Wi-Fi networks with their respective passwords, one each for guests, staff, and stock operations. I also deployed a virtual UniFi controller and adopted the access points into it, giving me a central place to manage the devices.
+I created three dedicated Wi-Fi networks for guests, staff and stock operations, each with its own password. This gave the boutique distinct wireless connections for customer access and day-to-day operations.
+
+The access points were adopted into the controller, completing the centralized setup.
 
 ## Women’s boutique gallery
 
@@ -26,13 +29,13 @@ I set up three Wi-Fi networks with their respective passwords, one each for gues
 
 ![The Frankie Shop at 7 Saint-Claude](assets/gallery/boutique.jpg)
 
-## Hardware and Shopify POS
+## Shopify POS setup
 
-The checkout package included an iPad running Shopify POS, the cash register (caisse), and a card payment terminal (TPE). I configured the Shopify POS to connect to the boutique network and tested it as a client of the Wi-Fi deployment.
+The checkout package included an iPad running Shopify POS, a cash register (caisse) and a card payment terminal (TPE).
 
-This check confirmed the POS could connect to the network. The hardware reference below illustrates the checkout equipment.
+I configured the Shopify POS connection to the boutique network and tested it as a connected client. The POS successfully connected to the deployed Wi-Fi, completing the network connectivity check for the checkout setup.
 
-![Hardware reference](assets/gallery/hardware.jpg)
+![Shopify checkout hardware reference](assets/gallery/hardware.jpg)
 
 ## Women’s boutique floor plans
 
@@ -58,12 +61,8 @@ This check confirmed the POS could connect to the network. The hardware referenc
 
 ![Men’s boutique interior, view 3](assets/mens/mens-3.jpg)
 
-Photography credited to Albin Durand in the supplied image filenames.
+Photography by Albin Durand.
 
 ### Ground and first floor plans
 
 ![Men’s boutique ground and first floor plans](assets/mens/mens-both-floors.png)
-
-The supplied plan shows the layout of both floors, with the marked UniFi access points and Shopify POS location.
-
-Network passwords and device addresses are omitted from this public portfolio.
