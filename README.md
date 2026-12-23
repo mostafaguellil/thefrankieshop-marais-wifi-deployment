@@ -12,7 +12,7 @@ I brought in the UniFi access points and configured them for the boutique. I gav
 
 I set up three Wi-Fi networks with their respective passwords, one each for guests, staff, and stock operations. I also deployed a virtual UniFi controller and adopted the access points into it, giving me a central place to manage the devices.
 
-## Boutique gallery
+## Women’s boutique gallery
 
 ### Storefront
 
@@ -34,7 +34,7 @@ This check confirmed the POS could connect to the network. The hardware referenc
 
 ![Hardware reference](assets/gallery/hardware.jpg)
 
-## Floor plans
+## Women’s boutique floor plans
 
 ### Ground floor
 
@@ -47,5 +47,23 @@ This check confirmed the POS could connect to the network. The hardware referenc
 ![Basement floor plan](assets/plans/basement.png)
 
 [View the original basement floor PDF](assets/basement-floor.pdf)
+
+## Men’s boutique
+
+### Boutique gallery
+
+![Men’s boutique interior, view 1](assets/mens/mens-1.jpg)
+
+![Men’s boutique interior, view 2](assets/mens/mens-2.jpg)
+
+![Men’s boutique interior, view 3](assets/mens/mens-3.jpg)
+
+Photography credited to Albin Durand in the supplied image filenames.
+
+### Ground and first floor plans
+
+![Men’s boutique ground and first floor plans](assets/mens/mens-both-floors.png)
+
+The supplied plan shows the layout of both floors, with the marked UniFi access points and Shopify POS location.
 
 Network passwords and device addresses are omitted from this public portfolio.
